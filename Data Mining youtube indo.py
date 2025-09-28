@@ -7,7 +7,7 @@ from Sastrawi.Stemmer.StemmerFactory import StemmerFactory
 Factory = StemmerFactory()
 stemmer = Factory.create_stemmer()
 
-API_KEY = 'AIzaSyCd2YRpKDnCc88QtSZn9PCjXLzlgK2X84o'
+
 Video_Id = 'e5awqOObmqo'
 
 youtube = build('youtube', 'v3', developerKey= API_KEY)
